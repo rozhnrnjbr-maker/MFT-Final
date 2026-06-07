@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Work Sans";
+  src: url(./Font/Work_Sans/WorkSans-VariableFont_wght.ttf);
+}
+
+@theme {
+  --color-base: #ffffff;
+  --color-secondary: #858584;
+  --color-perple: #a259ff;
+
+  --
+  --font-work: "Work Sans", sans-serif;
+}
