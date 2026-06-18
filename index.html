@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>NFT Marketplace</title>
 
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="Image/svg" href="Image/Storefront.svg" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -13,10 +14,555 @@
       href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- <script type="module" src="js/jquery.js"></script> -->
+    <script type="module" src="js/script.js"></script>
   </head>
 
-  <body>
-    <script type="module" src="js/jquery.js"></script>
-    <script type="module" src="js/script.js"></script>
+  <body class="font-work bg-background text-white">
+    <header
+      id="navbar"
+      class="bg-background/80 sticky top-0 right-0 left-0 z-50 flex items-center justify-between px-6 py-4 backdrop-blur-md md:px-12.5 md:py-6"
+    >
+      <nav class="flex w-full items-center justify-between xl:gap-80">
+        <img src="Image/logo.png" alt="NFT Marketplace" />
+
+        <button id="menu-btn" class="cursor-pointer md:hidden" type="button">
+          <img src="Image/Icons/Burger Menu.svg" alt="Burger Menu" />
+        </button>
+
+        <ul
+          id="mobile-menu"
+          class="hidden items-center gap-12.5 font-semibold md:flex"
+        >
+          <li>
+            <a
+              class="hover:text-purple focus:border-purple border-b-2 border-transparent transition-colors duration-300"
+              href="#"
+              >Marketplace</a
+            >
+          </li>
+          <li>
+            <a
+              class="hover:text-purple focus:border-purple border-b-2 border-transparent transition-colors duration-300"
+              href="#"
+              >Rankings</a
+            >
+          </li>
+          <li>
+            <a
+              class="hover:text-purple focus:border-purple border-b-2 border-transparent transition-colors duration-300"
+              href="#"
+              >Connect a wallet</a
+            >
+          </li>
+          <li>
+            <button
+              type="button"
+              class="bg-purple flex cursor-pointer items-center gap-3 rounded-[20px] px-7.5 py-5 transition-all duration-200 hover:scale-105 hover:opacity-90"
+            >
+              <img src="Image/Icons/User.svg" alt="user" />
+              <a href="Page2/index2.html">Sign up</a>
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <div
+        id="mobile-nav"
+        class="bg-background absolute top-full left-0 hidden w-full flex-col gap-6 px-8 py-8 md:hidden"
+      >
+        <a
+          class="hover:text-purple focus:border-purple border-b-2 border-transparent transition-colors duration-300"
+          href="#"
+          >Marketplace</a
+        >
+        <a
+          class="hover:text-purple focus:border-purple border-b-2 border-transparent transition-colors duration-300"
+          href="#"
+          >Rankings</a
+        >
+        <a
+          class="hover:text-purple focus:border-purple border-b-2 border-transparent transition-colors duration-300"
+          href="#"
+          >Connect a wallet</a
+        >
+
+        <button
+          type="button"
+          class="bg-purple flex w-50 items-center justify-center gap-3 rounded-[20px] px-7.5 py-5 transition-all duration-200 hover:scale-105 hover:opacity-90"
+        >
+          <img src="Image/Icons/User.svg" alt="User" />
+          <a href="Page2/index2.html">Sign Up</a>
+        </button>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-7xl">
+      <section
+        class="flex flex-col justify-between gap-10 px-8 py-20 md:flex-row md:gap-7.5 md:px-18 xl:px-28.75"
+      >
+        <div class="md:w-82.5 xl:w-127.5">
+          <h1
+            class="mb-5 text-[28px] font-semibold md:text-[38px] md:leading-[120%] xl:text-[67px] xl:leading-[110%]"
+          >
+            Discover Digital Art & Collect NFTs
+          </h1>
+
+          <p
+            class="mb-7.5 text-[16px] font-normal md:leading-[140%] xl:text-[22px] xl:leading-[180%]"
+          >
+            NFT Marketplace UI Created With Anima For Figma. Collect, Buy And
+            Sell Art From More Than 20k NFT Artists.
+          </p>
+
+          <button
+            type="button"
+            class="bg-purple mb-7.5 flex cursor-pointer items-center gap-3 rounded-[20px] px-12.5 py-5 font-semibold transition-all duration-200 hover:scale-105 hover:opacity-90 md:w-56"
+          >
+            <img src="Image/Icons/RocketLaunch.svg" alt="Rocket" />
+            Get Started
+          </button>
+
+          <div class="font-space flex gap-7.5">
+            <div>
+              <h2
+                class="font-bold md:text-[22px] md:leading-[160%] xl:text-[28px]"
+              >
+                240k+
+              </h2>
+              <p class="md:text-[16px] xl:text-[24px]">Total Sale</p>
+            </div>
+            <div>
+              <h2
+                class="font-bold md:text-[22px] md:leading-[160%] xl:text-[28px]"
+              >
+                100k+
+              </h2>
+              <p class="md:text-[16px] xl:text-[24px]">Auctions</p>
+            </div>
+            <div>
+              <h2
+                class="font-bold md:text-[22px] md:leading-[160%] xl:text-[28px]"
+              >
+                240k+
+              </h2>
+              <p class="md:text-[16px] xl:text-[24px]">Artists</p>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="bg-card w-full overflow-hidden rounded-[20px] md:h-82.5 md:w-82.5 xl:h-127.5 xl:w-127.5"
+        >
+          <img src="Image/Image Placeholder.png" alt="Space Walking" />
+
+          <div class="px-5 py-5.5">
+            <h2 class="mb-2.5 text-[22px] font-semibold">Space Walking</h2>
+
+            <div class="flex items-center gap-3">
+              <img
+                class="w-6"
+                src="Image/Avatar Placeholder.png"
+                alt="Animakid"
+              />
+              <span>Animakid</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-20 md:px-18 xl:px-29.25">
+        <div>
+          <h1
+            class="font-semibold md:text-[28px] md:leading-[140%] xl:text-[38px] xl:leading-[120%]"
+          >
+            Trending Collection
+          </h1>
+          <p
+            class="m mt-2.5 font-normal md:leading-[140%] xl:text-[22px] xl:leading-[160%]"
+          >
+            Checkout our weekly updated trending collection.
+          </p>
+        </div>
+
+        <div
+          id="collections"
+          class="gap7.5 mt-15 grid md:grid-cols-2 xl:flex xl:justify-between"
+        ></div>
+      </section>
+
+      <section class="py-20 md:px-18 xl:px-28.75">
+        <div class="flex items-end justify-between">
+          <div>
+            <h1
+              class="font-semibold md:text-[28px] md:leading-[140%] xl:text-[38px] xl:leading-[120%]"
+            >
+              Top creators
+            </h1>
+
+            <p
+              class="mt-2.5 md:w-85.5 md:text-[16px] md:leading-[140%] xl:text-[22px] xl:leading-[160%]"
+            >
+              Checkout Top Rated Creators on the NFT Marketplace
+            </p>
+          </div>
+
+          <button
+            type="button"
+            class="border-purple flex cursor-pointer items-center gap-3 rounded-[20px] border-2 py-5 transition-all duration-200 hover:scale-105 hover:bg-[#9d60f91d] hover:opacity-90 md:px-5 xl:px-12.5"
+          >
+            <img
+              class="md:w-5"
+              src="Image/Icons/RocketLaunchpurple.svg"
+              alt="Rocket"
+            />
+            <span class="font-semibold md:leading-[140%]">View Rankings</span>
+          </button>
+        </div>
+
+        <div
+          id="creators"
+          class="mt-15 grid gap-7.5 md:grid-cols-2 xl:grid-cols-4"
+        ></div>
+      </section>
+
+      <section class="px-28.75 py-20">
+        <h1
+          class="font-semibold md:text-[28px] md:leading-[140%] xl:text-[38px] xl:leading-[120%]"
+        >
+          Browse Categories
+        </h1>
+
+        <div
+          id="browse"
+          class="mt-15 grid grid-cols-2 gap-5 md:grid-cols-4 md:gap-7.5"
+        ></div>
+      </section>
+
+      <section class="px-28.75 py-20">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2
+              class="font-semibold md:text-[28px] md:leading-[140%] xl:text-[38px] xl:leading-[120%]"
+            >
+              Discover More NFTs
+            </h2>
+            <p
+              class="mt-2.5 md:text-[16px] md:leading-[140%] xl:text-[22px] xl:leading-[160%]"
+            >
+              Explore new trending NFTs
+            </p>
+          </div>
+
+          <button
+            type="button"
+            class="border-purple flex h-15 w-50 cursor-pointer items-center gap-3 rounded-[20px] border-2 px-12.5 py-5 transition-all duration-200 hover:scale-105 hover:bg-[#9d60f91d] hover:opacity-90"
+          >
+            <img class="w-5" src="Image/Icons/Eye.svg" alt="Eye" />
+            <span class="leading-[140%] font-semibold">See All</span>
+          </button>
+        </div>
+
+        <div
+          id="nfts"
+          class="mt-15 grid gap-7.5 md:grid-cols-2 xl:grid-cols-3"
+        ></div>
+      </section>
+
+      <section
+        class="relative mt-30 flex h-160 flex-col items-end justify-between gap-8 overflow-hidden px-8 pb-15 md:flex-row md:px-20"
+      >
+        <img
+          class="absolute inset-0 h-full w-full object-cover"
+          src="Image/Primary2.png"
+          alt="Mushrooms"
+        />
+
+        <div
+          class="from-purple absolute inset-0 z-10 bg-linear-to-t to-transparent"
+        ></div>
+
+        <div class="relative z-20">
+          <div
+            class="bg-card flex w-fit items-center gap-3 rounded-[20px] px-5 py-2.75"
+          >
+            <img
+              class="h-6 w-6 rounded-full"
+              src="Image/Avatar2.png"
+              alt="Shroomie"
+            />
+            <span>Shroomie</span>
+          </div>
+
+          <h2
+            class="mt-7.5 font-semibold md:text-[34px] md:leading-[120%] xl:text-[52px]"
+          >
+            Magic Mushrooms
+          </h2>
+
+          <button
+            type="button"
+            class="mt-7.5 flex cursor-pointer items-center gap-3 rounded-[20px] bg-white px-12.5 py-5 transition-all duration-300 hover:scale-105"
+          >
+            <img src="Image/Icons/Eye.svg" alt="Eye" />
+            <span class="text-background font-semibold">See NFT</span>
+          </button>
+        </div>
+
+        <div
+          class="font-space bg-card/50 z-20 w-73.75 rounded-[20px] p-7.5 backdrop-blur-2xl"
+        >
+          <p class="text-[12px]">Auction ends in:</p>
+
+          <div class="mt-2.5 flex gap-2.5">
+            <div>
+              <h3 id="hours" class="text-[38px] font-bold">59</h3>
+              <span class="text-[12px]">Hours</span>
+            </div>
+
+            <span class="text-[38px] font-bold">:</span>
+
+            <div>
+              <h3 id="minutes" class="text-[38px] font-bold">59</h3>
+              <span class="text-[12px]">Minutes</span>
+            </div>
+
+            <span class="text-[38px] font-bold">:</span>
+
+            <div>
+              <h3 id="seconds" class="text-[38px] font-bold">59</h3>
+              <span class="text-[12px]">Seconds</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-20 md:px-18 xl:px-28.75">
+        <div>
+          <h2
+            class="font-semibold md:text-[28px] md:leading-[140%] xl:text-[38px] xl:leading-[120%]"
+          >
+            How it works
+          </h2>
+          <p
+            class="md:leading[140%] md:text-[16px] xl:text-[22px] xl:leading-[160%]"
+          >
+            Find out how to get started
+          </p>
+        </div>
+
+        <div class="mx-7.5 mt-22 flex flex-col gap-7.5 md:flex-row">
+          <div
+            class="bg-card rounded-[20px] text-center md:h-84 md:w-77 xl:h-109.75 xl:w-82.5"
+          >
+            <img
+              class="mx-auto mt-2.5 md:w-40 xl:w-62.5"
+              src="Image/Icon1.png"
+              alt="Wallet"
+            />
+
+            <h3
+              class="mt-5 leading-[140%] font-semibold md:text-[16px] xl:text-[22px]"
+            >
+              Setup Your wallet
+            </h3>
+            <p class="mx-7.5 mt-2.5 md:text-[12px] xl:text-[16px]">
+              Set up your wallet of choice. Connect it to the Animarket by
+              clicking the wallet icon in the top right corner.
+            </p>
+          </div>
+
+          <div
+            class="bg-card rounded-[20px] text-center md:h-84 md:w-77 xl:h-109.75 xl:w-82.5"
+          >
+            <img
+              class="mx-auto mt-2.5 md:w-40 xl:w-62.5"
+              src="Image/Icon2.png"
+              alt="Collection"
+            />
+
+            <h3
+              class="mt-5 leading-[140%] font-semibold md:text-[16px] xl:text-[22px]"
+            >
+              Create Collection
+            </h3>
+            <p class="mx-7.5 mt-2.5 md:text-[12px] xl:text-[16px]">
+              Upload your work and setup your collection. Add a description,
+              social links and floor price.
+            </p>
+          </div>
+
+          <div
+            class="bg-card rounded-[20px] text-center md:h-84 md:w-77 xl:h-109.75 xl:w-82.5"
+          >
+            <img
+              class="mx-auto mt-2.5 md:w-40 xl:w-62.5"
+              src="Image/Icon3.png"
+              alt="Earing"
+            />
+
+            <h3
+              class="mt-5 leading-[140%] font-semibold md:text-[16px] xl:text-[22px]"
+            >
+              Start Earning
+            </h3>
+            <p class="mx-7.5 mt-2.5 md:text-[12px] xl:text-[16px]">
+              Choose between auctions and fixed-price listings. Start earning by
+              selling your NFTs or trading others.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="bg-card flex flex-col items-center justify-between rounded-[20px] md:mx-18 md:flex-row md:gap-7.5 md:p-7.5 xl:mx-28.75 xl:p-15"
+      >
+        <div>
+          <img
+            class="w-full rounded-[20px] md:h-70 md:w-75 xl:h-77.5 xl:w-106.25"
+            src="Image/Photo.png"
+            alt="Weekly Digest"
+          />
+        </div>
+
+        <div class="md:h-70 md:w-75 xl:h-68 xl:w-106.25">
+          <h2
+            class="font-semibold md:text-[28px] md:leading-[140%] xl:text-[38px] xl:leading-[120%]"
+          >
+            Join our weekly digest
+          </h2>
+
+          <p
+            class="mt-2.5 md:text-[16px] md:leading-[140%] xl:text-[22px] xl:leading-[160%]"
+          >
+            Get exclusive promotions & updates straight to your inbox.
+          </p>
+
+          <form
+            class="mt-10 rounded-[20px] bg-white xl:flex xl:h-15 xl:items-center"
+          >
+            <input
+              type="email"
+              placeholder="Enter your email here"
+              class="text-background h-full w-53.5 flex-1 rounded-l-[20px] border-none bg-transparent px-5 outline-none"
+            />
+
+            <button
+              type="submit"
+              class="bg-purple flex items-center justify-center gap-3 rounded-[20px] font-semibold transition-all duration-300 hover:scale-102 hover:opacity-90 xl:h-15 xl:w-52.75"
+            >
+              <img
+                class="w-5"
+                src="Image/Icons/EnvelopeSimple.svg"
+                alt="EnvelopeSimple"
+              />
+              Subscribe
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-card mt-20 px-18">
+      <div class="mx-auto max-w-262.5 py-10">
+        <div
+          class="flex flex-col gap-8 md:flex-col xl:flex-row xl:justify-between"
+        >
+          <div class="w-full xl:w-auto">
+            <img src="Image/logo.png" alt="NFT Marketplace" />
+
+            <p class="text-caption mt-8.25 max-w-60 leading-[140%]">
+              NFT marketplace UI created with Anima for Figma.
+            </p>
+
+            <p class="text-caption mt-5">Join our community</p>
+
+            <div class="mt-3.75 flex gap-3">
+              <a href="https://discord.com">
+                <img src="Image/Icons/DiscordLogo.svg" alt="Discord" />
+              </a>
+
+              <a href="https://youtube.com">
+                <img src="Image/Icons/YoutubeLogo.svg" alt="Youtube" />
+              </a>
+
+              <a href="https://x.com">
+                <img src="Image/Icons/TwitterLogo.svg" alt="Twitter" />
+              </a>
+
+              <a href="https://www.instagram.com">
+                <img src="Image/Icons/InstagramLogo.svg" alt="Instagram" />
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="font-space text-[22px] leading-[160%] font-bold">
+              Explore
+            </h3>
+
+            <ul class="text-caption mt-6.25 space-y-5">
+              <li>
+                <a href="#">Marketplace</a>
+              </li>
+
+              <li>
+                <a href="#">Rankings</a>
+              </li>
+
+              <li>
+                <a href="#">Connect a wallet</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="max-w-105">
+            <h3 class="font-space text-[22px] leading-[160%] font-bold">
+              Join Our Weekly Digest
+            </h3>
+
+            <p class="text-caption mt-6.25 text-[16px] leading-[140%]">
+              Get exclusive promotions & updates straight to your inbox.
+            </p>
+
+            <form class="mt-10 flex h-15 items-center rounded-[20px] bg-white">
+              <input
+                type="email"
+                placeholder="Enter your email here"
+                class="text-background h-full w-53.5 flex-1 rounded-l-[20px] border-none bg-transparent px-5 outline-none"
+              />
+
+              <button
+                type="submit"
+                class="bg-purple h-15 w-52.75 cursor-pointer rounded-[20px] font-semibold transition-all duration-300 hover:scale-100 hover:opacity-90"
+              >
+                Subscribe
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="border-secondary mt-7.5 border-t"></div>
+
+        <p class="text-caption mt-5 text-[12px]">
+          © NFT Market. Use this template freely.
+        </p>
+      </div>
+    </footer>
+
+    <button
+      id="scrollTopBtn"
+      class="bg-purple invisible fixed right-6 bottom-6 h-12 w-12 rounded-full text-white opacity-0 shadow-lg transition-all duration-300 hover:bg-purple-400"
+    >
+      ↑
+    </button>
   </body>
 </html>

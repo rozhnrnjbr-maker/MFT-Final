@@ -1,5 +1,27 @@
 {
+  "name": "MFT-Final",
+  "version": "1.0.0",
+  "license": "ISC",
+  "author": "Rozhan Ranjbar",
+  "type": "module",
+  "main": "script.js",
   "devDependencies": {
+    "json-server": "^1.0.0-beta.15",
+    "prettier": "^3.8.4",
+    "prettier-plugin-tailwindcss": "^0.8.0",
     "tailwindcss": "^4.3.0"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.0",
+    "axios": "^1.17.0",
+    "jquery": "^4.0.0",
+    "vite": "^8.0.16"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "tw": "npx @tailwindcss/cli -i ./css/main.css -o ./css/style.css --watch",
+    "api": "json-server --watch assets/data/users.json --port 3000"
   }
 }

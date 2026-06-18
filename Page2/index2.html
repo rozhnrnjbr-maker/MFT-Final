@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NFT Marketplace</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="icon" type="Image/svg" href="../Image/Storefront.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="../js/jquery.js"></script>
+  </head>
+  <body class="font-work bg-background text-white">
+    <header
+      id="navbar"
+      class="bg-background/80 sticky top-0 right-0 left-0 z-50 backdrop-blur-md xl:px-12.5 xl:py-5"
+    >
+      <nav class="flex items-center justify-between">
+        <img src="../Image/logo.png" alt="NFT Marketplace" />
+
+        <ul class="flex items-center gap-12.5 font-semibold">
+          <li>
+            <a
+              class="hover:text-purple focus:border-purple border-b-2 border-transparent transition-colors duration-300"
+              href="#"
+              >Marketplace</a
+            >
+          </li>
+          <li>
+            <a
+              class="hover:text-purple focus:border-purple border-b-2 border-transparent transition-colors duration-300"
+              href="#"
+              >Rankings</a
+            >
+          </li>
+          <li>
+            <a
+              class="hover:text-purple focus:border-purple border-b-2 border-transparent transition-colors duration-300"
+              href="#"
+              >Connect a wallet</a
+            >
+          </li>
+          <li>
+            <button
+              type="button"
+              class="bg-purple flex cursor-pointer items-center gap-3 rounded-[20px] transition-all duration-200 hover:scale-105 hover:opacity-90 xl:px-7.5 xl:py-5"
+            >
+              <img src="../Image/Icons/User.svg" alt="user" />
+              Sign up
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="flex w-full flex-col md:flex-row">
+        <div class="w-1/2">
+          <img
+            src="../Image/Page2/Image Placeholder.png"
+            class="h-172.75 w-152.5 object-cover"
+            alt="signup"
+          />
+        </div>
+
+        <div
+          class="bg-background flex w-full items-center justify-center pr-37.5 md:w-1/2"
+        >
+          <div class="w-full max-w-115">
+            <h1 class="text-[51px] font-semibold">Create Account</h1>
+
+            <p class="mt-5 text-[22px] leading-[160%]">
+              Welcome! Enter Your Details And Start Creating, Collecting And
+              Selling NFTs.
+            </p>
+
+            <form id="signupForm" class="mt-10 w-full space-y-3.75 md:w-82.5">
+              <div class="relative">
+                <img
+                  src="../Image/Page2/User.svg"
+                  class="absolute top-3.5 left-4"
+                />
+                <input
+                  id="username"
+                  type="text"
+                  placeholder="Username"
+                  class="text-background w-full rounded-[20px] bg-white py-3 pl-12 outline-none"
+                />
+                <p class="error mt-1 hidden text-sm text-red-500"></p>
+              </div>
+
+              <div class="relative">
+                <img
+                  src="../Image/Page2/EnvelopeSimple.svg"
+                  class="absolute top-3.5 left-4"
+                />
+                <input
+                  id="email"
+                  type="text"
+                  placeholder="Email Address"
+                  class="text-background w-full rounded-[20px] bg-white py-3 pl-12 outline-none"
+                />
+                <p class="error mt-1 hidden text-sm text-red-500"></p>
+              </div>
+
+              <div class="relative">
+                <img
+                  src="../Image/Page2/LockKey.svg"
+                  class="absolute top-3.5 left-4"
+                />
+                <input
+                  id="password"
+                  type="password"
+                  placeholder="Password"
+                  class="text-background w-full rounded-[20px] bg-white py-3 pl-12 outline-none"
+                />
+                <p class="error mt-1 hidden text-sm text-red-500"></p>
+              </div>
+
+              <div class="relative">
+                <img
+                  src="../Image/Page2/LockKey.svg"
+                  class="absolute top-3.5 left-4"
+                />
+                <input
+                  id="confirmPassword"
+                  type="password"
+                  placeholder="Confirm Password"
+                  class="text-background w-full rounded-[20px] bg-white py-3 pl-12 outline-none"
+                />
+                <p class="error mt-1 hidden text-sm text-red-500"></p>
+              </div>
+
+              <button
+                type="submit"
+                class="bg-purple w-full cursor-pointer rounded-[20px] py-3 font-semibold transition hover:scale-105"
+              >
+                Create account
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-card">
+      <div class="mx-auto max-w-262.5 py-10">
+        <div class="flex flex-col gap-10 md:flex-row">
+          <div>
+            <img src="../Image/logo.png" alt="NFT Marketplace" />
+
+            <p class="text-caption mt-8.25 max-w-60 leading-[140%]">
+              NFT marketplace UI created with Anima for Figma.
+            </p>
+
+            <p class="text-caption mt-5">Join our community</p>
+
+            <div class="mt-3.75 flex gap-3">
+              <a href="https://discord.com">
+                <img src="../Image/Icons/DiscordLogo.svg" alt="Discord" />
+              </a>
+
+              <a href="https://youtube.com">
+                <img src="../Image/Icons/YoutubeLogo.svg" alt="Youtube" />
+              </a>
+
+              <a href="https://x.com">
+                <img src="../Image/Icons/TwitterLogo.svg" alt="Twitter" />
+              </a>
+
+              <a href="https://www.instagram.com">
+                <img src="../Image/Icons/InstagramLogo.svg" alt="Instagram" />
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="font-space text-[22px] leading-[160%] font-bold">
+              Explore
+            </h3>
+
+            <ul class="text-caption mt-6.25 space-y-5">
+              <li>
+                <a href="#">Marketplace</a>
+              </li>
+
+              <li>
+                <a href="#">Rankings</a>
+              </li>
+
+              <li>
+                <a href="#">Connect a wallet</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="max-w-105">
+            <h3 class="font-space text-[22px] leading-[160%] font-bold">
+              Join Our Weekly Digest
+            </h3>
+
+            <p class="text-caption mt-6.25 text-[16px] leading-[140%]">
+              Get exclusive promotions & updates straight to your inbox.
+            </p>
+
+            <form class="mt-10 flex h-15 items-center rounded-[20px] bg-white">
+              <input
+                type="email"
+                placeholder="Enter your email here"
+                class="text-background h-full w-53.5 flex-1 rounded-l-[20px] border-none bg-transparent px-5 outline-none"
+              />
+
+              <button
+                type="submit"
+                class="bg-purple h-15 w-52.75 cursor-pointer rounded-[20px] font-semibold transition-all duration-300 hover:scale-100 hover:opacity-90"
+              >
+                Subscribe
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="border-secondary mt-7.5 border-t"></div>
+
+        <p class="text-caption mt-5 text-[12px]">
+          © NFT Market. Use this template freely.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
